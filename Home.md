@@ -29,8 +29,8 @@ Progress bar shows number of items checked out of total (also updated between us
 ## Backend
 
 ### Flask-socketio
-The site uses websockets from [flask-SocketIO](https://flask-socketio.readthedocs.org), which constantly listen for specific client actions and respond by communicating certain actions to all clients.
+The site uses websockets from [flask-SocketIO](https://flask-socketio.readthedocs.org), which constantly listens for specific client actions and respond by communicating certain actions to all clients.
 
-### MongoDB
-A single [Mongo database] (https://www.mongodb.org/) stores form responses inside a collection called checkboxes. 
-Each entry tracks the date, user, checkbox id & state, and a comment(for a planned feature).
+### Database
+A [Mongo] (https://www.mongodb.org/) or [MySQL] (https://www.mysql.com/) database stores form responses and is used to update all clients. 
+Each entry tracks the date, user, checkbox id & state, and a comment box.
